@@ -1,79 +1,30 @@
 <div align="center">
 
-# hey, i'm nasar 👋
+# Nasar
 
-**open source enthusiast · typescript · next.js · building in public**
+**Local-first tools, systems programming, and developer tooling**
 
-[![GitHub followers](https://img.shields.io/github/followers/Abu103?style=flat-square&color=58a6ff&labelColor=0d1117&logo=github&label=followers)](https://github.com/Abu103)
-[![GitHub stars](https://img.shields.io/github/stars/Abu103?style=flat-square&color=58a6ff&labelColor=0d1117&logo=github&label=total%20stars)](https://github.com/Abu103)
-![Profile Views](https://komarev.com/ghpvc/?username=Abu103&style=flat-square&color=58a6ff&labelColor=0d1117&label=profile+views)
+`Rust` · `Go` · `TypeScript` · `Kotlin` · `Python`
 
 </div>
 
 ---
 
-### about me
+### What I'm building
 
-```ts
-const nasar = {
-  focus:      ["open source", "web apps", "dev tooling"],
-  stack:      ["TypeScript", "Next.js", "Svelte", "Node.js"],
-  currently:  "building filmhive & codecraft-next",
-  learning:   "contributing more to projects I actually use",
-  goal:       "ship things that other people find useful",
-  status:     "💭 may be slow to respond — but I always show up",
-};
-```
+| Project | What it does | Stack |
+|---------|--------------|-------|
+| [**Clopsie**](https://github.com/Abu103/clopsie) | Local-first, account-free screen recorder for Android and Windows 11 | `Rust` |
+| [**Valenced Quest Completer**](https://github.com/Abu103/valenced-quest-completer) | Background quest automation plugin for Valenced, with a platform-neutral core | `TypeScript` |
+| [**zedrun-go**](https://github.com/Abu103/zedrun-go) | One static binary that compiles and runs the current file in Zed, in any language | `Go` |
+| [**Anvil**](https://github.com/Abu103/anvil) | Compiler for a small typed language: tree-walk interpreter, bytecode VM, native x86-64 ELF | `Go` |
+| [**Cinder**](https://github.com/Abu103/cinder) | Crash-safe Bitcask-style key-value store | `Go` |
 
----
+### Open source
 
-### 🔨 what i'm building
+- Contributing to Android modding tooling around [Morphe](https://github.com/MorpheApp/morphe-patches)
+- Earlier work: [filmhive](https://github.com/Abu103/filmhive), [codecraft-next](https://github.com/Abu103/codecraft-next), [PlayScope](https://github.com/Abu103/PlayScope), [delta-next](https://github.com/Abu103/delta-next), [weather-svelte](https://github.com/Abu103/weather-svlelte)
 
-| project | what it does | stack |
-|---------|-------------|-------|
-| [**filmhive**](https://github.com/Abu103/filmhive) | movie browsing & discovery app | `JavaScript` |
-| [**codecraft-next**](https://github.com/Abu103/codecraft-next) | in-browser code editor | `TypeScript` `Next.js` |
-| [**PlayScope**](https://github.com/Abu103/PlayScope) | game discovery app | `JavaScript` |
-| [**delta-next**](https://github.com/Abu103/delta-next) | next.js experimental project | `TypeScript` |
-| [**sudo-proxy**](https://github.com/Abu103/sudo-proxy) | proxy utility | `TypeScript` |
-| [**weather-svelte**](https://github.com/Abu103/weather-svlelte) | weather app | `Svelte` |
+### Stack
 
----
-
-### 📈 stats
-<div align="center">
-
-[![GitHub Stats](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Abu103&theme=github_dark)](https://github.com/Abu103)
-
-</div>
-
----
-
-### 🌱 open source contributions
-
-> actively looking for good first issues in projects i use daily.  
-> if you maintain a TypeScript / Next.js project and want a contributor — open an issue, i'll look at it.
-
-currently contributing to:
-- [`fmhy/edit`](https://github.com/fmhy/edit) — FMHY resource editor
-
----
-
-### 🛠 stack
-
-![TypeScript](https://img.shields.io/badge/TypeScript-0d1117?style=flat-square&logo=typescript&logoColor=3178c6)
-![Next.js](https://img.shields.io/badge/Next.js-0d1117?style=flat-square&logo=next.js&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-0d1117?style=flat-square&logo=javascript&logoColor=f7df1e)
-![Svelte](https://img.shields.io/badge/Svelte-0d1117?style=flat-square&logo=svelte&logoColor=ff3e00)
-![Node.js](https://img.shields.io/badge/Node.js-0d1117?style=flat-square&logo=node.js&logoColor=339933)
-![Go](https://img.shields.io/badge/Go-0d1117?style=flat-square&logo=go&logoColor=00ADD8)
-![Python](https://img.shields.io/badge/Python-0d1117?style=flat-square&logo=python&logoColor=3776ab)
-![Git](https://img.shields.io/badge/Git-0d1117?style=flat-square&logo=git&logoColor=f05032)
-
----
-
-<div align="center">
-
-*open to contributing · open to feedback · just building*
-
-</div>
+`Rust` `Go` `TypeScript` `JavaScript` `Next.js` `Svelte` `Node.js` `Kotlin` `Python` `Git`
