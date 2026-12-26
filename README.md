@@ -1,10 +1,8 @@
 <div align="center">
 
-# NASAR
+# nasar
 
 **Local-first tools, systems programming and developer tooling.**
-
-Monochrome by default.
 
 Rust · Go · TypeScript · Kotlin · Python
 
